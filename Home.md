@@ -1,3 +1,12 @@
+## Audio Input  
+
+Sync In - primary will sync to incoming signal if Sync Select is set to Ext  
+
+## Audio Outputs
+
+Modulator Out - output of the modulator oscillator  
+Primary Output - final output of the primary oscillator after processing by timbre, symmetry, harmonics, and amp
+
 ##  Full list of planned controls
 
 * modulatorCoarseKnob - coarse adjust modulator frequency
