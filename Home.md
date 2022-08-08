@@ -1,0 +1,35 @@
+##  Full list of planned controls
+
+* modulatorCoarseKnob - coarse adjust modulator frequency
+* modulatorFineKnob - fine adjust modulator frequency
+* modulatorOctaveInput - 1V/octave CV input
+* modulatorFrequencyInput - CV input adjusts modulator frequency
+* modulatorFrequencyAdjustKnob - attenuates modulatorFrequencyInput
+* modulatorFrequencyModAmountKnob - amount of modulation from modulator to frequency of primary
+* modulatorAmpModAmountKnob - amount of modulation from modulator to amp
+* modulatorTimbreModAmountKnob - amount of modulation from modulator to timbre
+* modulatorFrequencyModInput - adjusts modulatorFrequencyModAmount CV input
+* modulatorFrequencyModAdjustKnob - attenuates modulatorFrequencyModInput
+* modulatorAmpModInput - adjusts modulatorAmpModAmount CV input
+* modulatorAmpModAdjustKnob - attenuates modulatorAmpModInput
+* modulatorTimbreModInput - adjusts modulatorTimbreModAmount CV input
+* modulatorTimbreModAdjustKnob - attenuates modulatorTimbreModInput
+* primaryCoarseKnob - coarse adjust modulator frequency
+* primaryFineKnob - fine adjust primary frequency
+* primaryShapeKnob - adjust waveshape
+* primaryOctaveInput - 1V/octave CV input
+* primaryFrequencyInput - CV input adjusts primary frequency
+* primaryFrequencyAdjustKnob - attenuates primaryFrequencyInput
+* primaryShapeModInput - CV input adjusts primary waveshape
+* primaryShapeModAdjustKnob - attenuates primaryShapeModInput
+* timbreKnob - adjusts timbre amount
+* timbreModInput - CV input adjusts timbre amount
+* timbreModAdjustKnob - attenuates timbreModInput
+* symmetryKnob - adjusts symmetry
+* symmetryModInput - CV input adjusts symmetry
+* symmetryModAdjustKnob - attenuates symmetryModInput
+* harmonicsKnob - adjusts harmonics
+* harmonicsModInput - CV input adjusts harmonics
+* harmonicsModAdjustKnob - attenuates harmonicsModInput
+* ampModInput - CV input adjusts amp
+* ampModAdjustKnob - attenuates ampModInput
