@@ -43,6 +43,17 @@ Primary Output - final output of the primary oscillator after processing by timb
 * ampModInput - CV input adjusts amp
 * ampModAdjustKnob - attenuates ampModInput  
 
+## Harmonics Processor  
+This is intended to emulate the harmonics knob on the Buchla 259's timbre section: it does not affect the signal when centered, only outputs odd harmonics at full counterclockwise, and only outputs even harmonics at full clockwise.  
+
+### Table of Harmonics Processor effects:  
+
+```
+1 only odd harmonics are output
+5 no effect on signal
+10 only even harmonics are output
+```
+
 ## Primary Waveshape Overhaul  
 
 The following changes are planned for the Primary Waveshape behavior: 
