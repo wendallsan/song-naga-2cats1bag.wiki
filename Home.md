@@ -41,4 +41,31 @@ Primary Output - final output of the primary oscillator after processing by timb
 * harmonicsModInput - CV input adjusts harmonics
 * harmonicsModAdjustKnob - attenuates harmonicsModInput
 * ampModInput - CV input adjusts amp
-* ampModAdjustKnob - attenuates ampModInput
+* ampModAdjustKnob - attenuates ampModInput  
+
+## Primary Waveshape Overhaul  
+
+The following changes are planned for the Primary Waveshape behavior: 
+
+- Primary Waveshape will transition from sine to square to PWM when Primary Wave Select is set to square.  
+- Primary Waveshape will transition from triangle to saw to synced saw when Primary Wave Select is set to triangle.  
+squarewave knob will change shape from sine to square to pwm  
+
+### Table of primary waveshapes:  
+```
+SQUARE MODE:
+1  SINE
+...
+5  SQUARE 
+6  60% PWM
+...
+10  PWM 90%  
+
+SAW MODE:  
+1  TRI  
+..  
+5  SAW  
+6 SUPERSAW SLIGHT DETUNE  
+..  
+10  SUPERSAW BIG DETUNE
+```
