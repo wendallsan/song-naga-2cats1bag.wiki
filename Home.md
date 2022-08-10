@@ -30,7 +30,9 @@ Primary Output - final output of the primary oscillator after processing by timb
 * primaryFrequencyInput - CV input adjusts primary frequency
 * primaryFrequencyAdjustKnob - attenuates primaryFrequencyInput
 * primaryShapeModInput - CV input adjusts primary waveshape
-* primaryShapeModAdjustKnob - attenuates primaryShapeModInput
+* primaryShapeModAdjustKnob - attenuates primaryShapeModInput  
+* chaosKnob - adjusts chaos amount  
+* chaosInput - CV input adjusts chaos amount  
 * timbreKnob - adjusts timbre amount
 * timbreModInput - CV input adjusts timbre amount
 * timbreModAdjustKnob - attenuates timbreModInput
