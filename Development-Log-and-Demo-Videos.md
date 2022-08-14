@@ -1,29 +1,30 @@
-2022-08-02  
+2022-08-09  
 
-Single oscillator with USB-MIDI control, frequency knob, lfo, and wave select.
+Chaos Knob  
 
-https://www.youtube.com/watch?v=T7BeMALjfKM  
-
-2022-08-04  
-
-Dual oscillators with fine pitch control, range switch (lfo or vco), and wave select for the modulator.  
-
-https://www.youtube.com/watch?v=CZa9N0Aj5Ck  
-
-2022-08-05  
-
-Wavefolder and Symmetry knobs.  
-
-https://www.youtube.com/watch?v=hrkMDeGeUJw  
+[![Watch the video](https://img.youtube.com/vi/87OT5kVHI7s/hqdefault.jpg)](https://www.youtube.com/watch?v=87OT5kVHI7s)
 
 2022-08-06  
 
 Hard sync from the Primary Oscillator to the Modulator, amplitude modulation, and timbre Modulation  
 
-https://www.youtube.com/watch?v=JBDEpPwIMqo  
+[![Watch the video](https://img.youtube.com/vi/JBDEpPwIMqo/hqdefault.jpg)](https://www.youtube.com/watch?v=JBDEpPwIMqo) 
 
-2022-08-09  
+2022-08-05  
 
-Chaos Knob  
+Wavefolder and Symmetry knobs.  
 
-https://www.youtube.com/watch?v=87OT5kVHI7s
+[![Watch the video](https://img.youtube.com/vi/hrkMDeGeUJw/hqdefault.jpg)](https://www.youtube.com/watch?v=hrkMDeGeUJw)    
+
+2022-08-04  
+
+Dual oscillators with fine pitch control, range switch (lfo or vco), and wave select for the modulator.  
+
+[![Watch the video](https://img.youtube.com/vi/CZa9N0Aj5Ck/hqdefault.jpg)](https://www.youtube.com/watch?v=CZa9N0Aj5Ck)
+
+
+2022-08-02  
+
+Single oscillator with USB-MIDI control, frequency knob, lfo, and wave select.
+
+[![Watch the video](https://img.youtube.com/vi/T7BeMALjfKM/hqdefault.jpg)](https://www.youtube.com/watch?v=T7BeMALjfKM)
